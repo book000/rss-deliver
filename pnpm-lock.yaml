@@ -195,8 +195,8 @@ importers:
         specifier: 26.6.11
         version: 26.6.11
       canvas:
-        specifier: 3.2.3
-        version: 3.2.3
+        specifier: 3.2.4
+        version: 3.2.4
       cheerio:
         specifier: 1.2.0
         version: 1.2.0
@@ -1055,8 +1055,8 @@ packages:
   caniuse-lite@1.0.30001830:
     resolution: {integrity: sha512-0TFl6VuW52V0JxUPXnqjNNxZ9I8bAH9to34KYZZBUWe/5yD+YBWda/mBXxlwnLLHm5LSoGyyo2KeuNheSJXywA==}
 
-  canvas@3.2.3:
-    resolution: {integrity: sha512-PzE5nJZPz72YUAfo8oTp0u3fqqY7IzlTubneAihqDYAUcBk7ryeCmBbdJBEdaH0bptSOe2VT2Zwcb3UaFyaSWw==}
+  canvas@3.2.4:
+    resolution: {integrity: sha512-SPB2AJmCd31jaF1VQ0nymJKUPwNAg78LVnkWwCDYsA4jcEHnmo2VCU3isAmhUiurJpW13K3KmJxlLi+K9yvUDA==}
     engines: {node: ^18.12.0 || >= 20.9.0}
 
   change-case@5.4.4:
@@ -2669,7 +2669,7 @@ snapshots:
 
   caniuse-lite@1.0.30001830: {}
 
-  canvas@3.2.3:
+  canvas@3.2.4:
     dependencies:
       node-addon-api: 7.1.1
       prebuild-install: 7.1.3
