@@ -27,7 +27,7 @@
     "preinstall": "npx only-allow pnpm"
   },
   "devDependencies": {
-    "@book000/eslint-config": "1.17.18",
+    "@book000/eslint-config": "1.18.13",
     "@book000/node-utils": "1.27.11",
     "@types/node": "26.6.11",
     "canvas": "3.2.4",
