@@ -33,8 +33,7 @@ it('lists the entries with the largest comic image of each article', async () =>
   expect(await savedWidth(items[0]['content:encoded'])).toBe(84)
 })
 
-// Known defect: the "-s" thumbnail suffix is only removed when no extension follows it
-it.fails('requests the original of a thumbnail without a link', async () => {
+it('requests the original of a thumbnail without a link', async () => {
   const requests = stubFetch({
     'index.rdf': readFixture('fish-4koma-index.rdf'),
     '/archives/':

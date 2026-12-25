@@ -70,6 +70,12 @@ export default class PhysicalUpLettuceClub extends BaseService {
         pubDate,
       })
     }
+
+    if (items.length === 0) {
+      logger.warn('❗ No items found')
+      return { status: false, items: [] }
+    }
+
     return {
       status: true,
       items,

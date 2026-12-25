@@ -48,8 +48,7 @@ it.each([
   await expectUnavailable(new GitHubEvents().collect())
 })
 
-// Known defect: a body without a calendar is published as an empty feed
-it.fails.each([
+it.each([
   ['an empty 200 response', ''],
   ['a malformed body', '<html>error</html>'],
 ])('reports unavailable on %s', async (_, body) => {

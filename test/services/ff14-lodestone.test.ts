@@ -75,8 +75,7 @@ describe.each([
     await expect(new Service().collect()).rejects.toThrow(message)
   })
 
-  // Known defect: an unexpected page is published as an empty feed
-  it.fails.each([
+  it.each([
     ['an empty 200 response', ''],
     ['a malformed body', '<html><bo'],
   ])('reports unavailable on %s', async (_, body) => {

@@ -95,7 +95,7 @@ export default class Fish4Koma extends BaseService {
           return
         }
         // Convert a thumbnail URL (-s suffix) to the original image URL
-        const fullImageUrl = src.replace(/-s$/, '')
+        const fullImageUrl = src.replace(/-s(?=\.[a-zA-Z]+$|$)/, '')
         images.push(fullImageUrl)
       })
 
