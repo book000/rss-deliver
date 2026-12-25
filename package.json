@@ -19,17 +19,19 @@
     "dev": "tsx watch ./src/main.ts",
     "fix": "run-s fix:prettier fix:eslint",
     "fix:eslint": "eslint . -c eslint.config.mjs --fix",
-    "fix:prettier": "prettier --write src",
+    "fix:prettier": "prettier --write src test",
     "lint": "run-p lint:prettier lint:eslint lint:tsc",
     "lint:eslint": "eslint . -c eslint.config.mjs",
-    "lint:prettier": "prettier --check src",
+    "lint:prettier": "prettier --check src test",
     "lint:tsc": "tsc",
-    "preinstall": "npx only-allow pnpm"
+    "preinstall": "npx only-allow pnpm",
+    "test": "vitest run --coverage"
   },
   "devDependencies": {
     "@book000/eslint-config": "1.17.18",
     "@book000/node-utils": "1.27.27",
     "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
     "canvas": "3.2.5",
     "cheerio": "1.2.0",
     "eslint": "10.17.0",
@@ -41,7 +43,8 @@
     "prettier": "3.10.3",
     "sharp": "0.35.6",
     "tsx": "4.23.16",
-    "typescript": "6.0.3"
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
   },
   "packageManager": "pnpm@12.30.1+sha512.d097715d3b7b03933428fe0674dbcebd8feba73d08a05d9e0280138846b4aefecf56d8bf809fca0cd7e7362f28e16cb5fdd5fcd9effd5b44269da9895d4ac7a9",
   "pnpm": {

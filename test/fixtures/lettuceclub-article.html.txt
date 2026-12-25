@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ja"><body>
+<time datetime="2024-02-09T21:50:04+09:00" class="text-neutral-400 text-xs">2024.02.09 21:50</time>
+<figure><a href="/news/article/1178991/i12620154/"><img src="https://www.lettuceclub.net/i/N1/1178991/12620154.jpg?w=680" alt=""></a></figure>
+<figure><img src="https://www.lettuceclub.net/i/N1/1178991/12620370.jpg?w=680" alt=""></figure>
+<figure><img src="https://news.walkerplus.com/article/1178703/12614162_615.jpg" alt=""></figure>
+<figure><img src="/asset/img/base/icon-tagGray.svg" alt=""></figure>
+<aside><time datetime="2024-03-01T00:00:00+09:00">ranking</time></aside>
+</body></html>

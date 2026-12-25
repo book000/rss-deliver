@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja"><body>
+<a href="/news/article/1178991/display/" class="md:flex md:gap-x-4">
+                  <figure class="relative w-full h-[154px] md:w-[386px] md:flex-shrink-0 overflow-hidden">
+                    <img class="w-full h-full object-cover" loading="lazy" src="/i/N1/1178991/12620154.jpg?w=700" alt="誰かと一緒に汗を流すのって楽しい！ 家族でボウリングに行ってみた／体力アップ１年生（9）">
+                    <span class="absolute top-2 left-2 bg-orange-500 rounded-full p-2 text-white text-xs leading-none">最新話</span>
+                  </figure>
+                  <p class="mt-4 md:mt-0">誰かと一緒に汗を流すのって楽しい！ 家族でボウリングに行ってみた／体力アップ１年生（9）</p>
+                </a>
+<a class="relative w-full h-full flex flex-col gap-2" href="/news/article/1178703/display/">
+                      <span class="absolute top-2 left-2 bg-orange-500 rounded-full px-2 py-1 text-white text-xs">第1回</span>
+                      <figure class="w-full h-32 rounded-lg overflow-hidden">
+                        <img class="w-full h-full object-cover object-center" loading="lazy" src="/i/N1/1178703/12614157.jpg?w=700" alt="42歳で出産してから体重が戻らない。老け込むにはまだ早い！たかぎなおこさんが体力づくりを意識したきっかけ／体力アップ１年生（1）">
+                      </figure>
+                      <p class="relative w-full text-neutral-600 text-xs leading-tight">
+    
+                        #美容・健康
+                      </p>
+                      <p class="w-full line-clamp-3">42歳で出産してから体重が戻らない。老け込むにはまだ早い！たかぎなおこさんが体力づくりを意識したきっかけ／体力アップ１年生（1）</p>
+                    </a>
+</body></html>

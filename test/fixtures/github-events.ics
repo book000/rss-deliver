@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTART:20230913T040000Z
+DTEND:20230913T090000Z
+UID:older@google.com
+DESCRIPTION:<a href="/relative">relative</a> <a href="https://www.event
+ -info.example.com/older/">site</a>
+SUMMARY:Older event
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20240822T010000Z
+DTEND:20240822T090000Z
+UID:newer@google.com
+LOCATION:Pacifico Yokohama North\, 1-chome-1-2 Minatomirai
+SUMMARY:Newer event (talk 9:30)
+END:VEVENT
+END:VCALENDAR
