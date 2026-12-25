@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+ xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns="http://purl.org/rss/1.0/"
+ xmlns:content="http://purl.org/rss/1.0/modules/content/"
+ xmlns:taxo="http://purl.org/rss/1.0/modules/taxonomy/"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:syn="http://purl.org/rss/1.0/modules/syndication/"
+ xmlns:admin="http://webns.net/mvcb/"
+ xmlns:atom="http://www.w3.org/2005/Atom"
+>
+<channel rdf:about="https://nyopenasu.livedoor.blog/">
+<title>魚の4コマ</title>
+<link>https://nyopenasu.livedoor.blog/</link>
+<description>魚 の 4 コ マ だ よ ！ ！ ！ ！ ！
+
+</description>
+<dc:language>ja</dc:language>
+<admin:generatorAgent rdf:resource="http://blog.livedoor.com/?v=2.0" />
+<atom:link rel="hub" href="http://pubsubhubbub.appspot.com" />
+<items>
+ <rdf:Seq>
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31266301.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31258859.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31255195.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31251250.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31248029.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31244397.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31240645.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31233362.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31229805.html" />
+  <rdf:li rdf:resource="https://nyopenasu.livedoor.blog/archives/31226046.html" />
+ </rdf:Seq>
+</items>
+</channel>
+<item rdf:about="https://nyopenasu.livedoor.blog/archives/31266301.html">
+<title>魚の4コマ「ならおk」</title>
+<link>https://nyopenasu.livedoor.blog/archives/31266301.html</link>
+<description>LINEスタンプ販売中！魚の4コマニョペ茄子KADOKAWA2021-04-30           </description>
+<dc:date>2026-12-25T11:55:43+09:00</dc:date>
+<dc:subject>魚の4コマ</dc:subject>
+
+</item>
+<item rdf:about="https://nyopenasu.livedoor.blog/archives/31258859.html">
+<title>魚の4コマ「カバに失礼な会」</title>
+<link>https://nyopenasu.livedoor.blog/archives/31258859.html</link>
+<description>LINEスタンプ販売中！魚の4コマニョペ茄子KADOKAWA2021-04-30           </description>
+<dc:date>2026-12-23T11:56:38+09:00</dc:date>
+<dc:subject>魚の4コマ</dc:subject>
+
+</item>
+</rdf:RDF>

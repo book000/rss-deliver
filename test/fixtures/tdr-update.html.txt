@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja"><body>
+<div class="listUpdate">
+  <ul>
+    <li><a href="/tdr/news/detail/240101.html">
+      <p class="date">2026.7.4 更新情報</p>
+      <span class="iconTag">パーク</span>
+      <p class="txt">ショーの公演時間を更新しました</p>
+    </a></li>
+    <li><a href="https://media.example.com/guide.pdf">
+      <p class="date">2026.12.20 更新情報</p>
+      <span class="iconTag">ホテル</span>
+      <p class="txt">ご利用案内を更新しました</p>
+    </a></li>
+  </ul>
+</div>
+</body></html>

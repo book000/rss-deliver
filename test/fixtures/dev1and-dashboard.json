@@ -1,0 +1,55 @@
+{
+  "last_updated_at": "2026/12/25 20:00:34",
+  "data": {
+    "weekly_hit": {
+      "count": [],
+      "items": [
+        {
+          "id": 168256127,
+          "name": "",
+          "title": "「IQが30違うと会話が成り立たない」は本当か",
+          "url": "https://feed.dev1and.com/api/v1/feeds/168256127/hit/api",
+          "domain": "https://blog.tinect.jp",
+          "tags": "テクノロジー,コミュニケーション,あとで読む,社会,知能,科学,文章,communication,心理,脳",
+          "good_count": 590,
+          "hit_count": 5
+        },
+        {
+          "id": 168958819,
+          "name": "NHKニュース",
+          "title": "マイナポータル 不正アクセス 約30万人分の個人情報漏えいか",
+          "url": "https://feed.dev1and.com/api/v1/feeds/168958819/hit/api",
+          "domain": "https://news.web.nhk",
+          "tags": "テクノロジー,セキュリティ,行政,マイナンバー,あとで読む,security,システム,個人情報,これはひどい,NHK,mynumber",
+          "good_count": 476,
+          "hit_count": 2
+        }
+      ]
+    },
+    "weekly_hatena": {
+      "count": [],
+      "items": [
+        {
+          "id": 168256127,
+          "name": "",
+          "title": "「IQが30違うと会話が成り立たない」は本当か",
+          "url": "https://feed.dev1and.com/api/v1/feeds/168256127/hit/api",
+          "domain": "https://blog.tinect.jp",
+          "tags": "テクノロジー,コミュニケーション,あとで読む,社会,知能,科学,文章,communication,心理,脳",
+          "good_count": 590,
+          "hit_count": 5
+        },
+        {
+          "id": 168030030,
+          "name": "",
+          "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+          "url": "https://feed.dev1and.com/api/v1/feeds/168030030/hit/api",
+          "domain": "https://www.itmedia.co.jp",
+          "tags": "テクノロジー,AI,Muse,あとで読む,広告,Meta,人工知能,プライバシー,マーケティング,facebook,instagram",
+          "good_count": 501,
+          "hit_count": 3
+        }
+      ]
+    }
+  }
+}

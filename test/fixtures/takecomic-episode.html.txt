@@ -1,0 +1,2 @@
+<!DOCTYPE html>
+<html lang="ja"><body><div id="comici-viewer" data-comici-viewer-id="dc764f6837a4ed6ecf80196272037ded"></div></body></html>

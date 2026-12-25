@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="ja"><head></head><body>
+<article><header class="TlK-ra_blogHeader"><div class="JlzzPW_container"><h1 class="TlK-ra_blogTitle">アドベントカレンダーの公開にはPublicationの「リスト」機能が便利です</h1><div class="TlK-ra_blogMeta"><div class="wa4gLG_label wa4gLG_medium wa4gLG_announcement">お知らせ</div><time datetime="2026-12-11">2026.12.11<!-- -->に投稿</time></div></div></header><div class="TlK-ra_blogBody"><div class="znc"><p data-line="2" class="code-line">いつもZennをご利用いただきありがとうございます。Zenn運営チームです。</p>
+<p data-line="4" class="code-line">12月に入り、Publicationでアドベントカレンダーを開催されているチームも多いのではないでしょうか。Publicationの「リスト」機能を使うと、アドベントカレンダーの記事を1つのページにまとめて公開できます。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div></div><footer class="TlK-ra_blogFooter"></footer></article>
+
+</body></html>

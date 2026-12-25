@@ -134,6 +134,7 @@ dist
 
 # other
 output/
+.vitest/
 
 # 記事フェッチキャッシュ
 .article-cache/

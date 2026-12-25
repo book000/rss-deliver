@@ -47,17 +47,14 @@ Each feed is published at `https://book000.github.io/rss-deliver/<Name>.xml`.
 pnpm install        # install dependencies
 pnpm start          # collect all sources once and write ./output
 pnpm dev            # same, restarting on file changes (tsx watch)
+pnpm test           # Vitest with coverage (offline)
 pnpm lint           # prettier --check, eslint and tsc
 pnpm fix            # prettier --write and eslint --fix
 ```
 
 `pnpm start` sends real requests to every source and to `book000.github.io`. It needs network access but no credentials.
 
-There is no test framework. `src/verify/disney-parks-new-shows.ts` is an offline verification script for the `DisneyParksNewShows` classifier, parsers and merge logic; it uses the fixtures in `src/verify/fixtures` and makes no network requests:
-
-```bash
-pnpm exec tsx src/verify/disney-parks-new-shows.ts
-```
+Tests are in `test/` and make no network requests; CI runs `pnpm test` on pushes and pull requests.
 
 ## Configuration
 
@@ -97,6 +94,7 @@ The `Node CI` workflow (`.github/workflows/nodejs-ci-pnpm.yml`) runs the reusabl
 
 1. Create `src/services/<name>.ts` with a class that extends `BaseService` and implements `information()` and `collect()`.
 2. Register an instance in the `services` array in `src/main.ts`. The class name becomes the feed file name.
+3. Add a fixture-based test in `test/`, the service's routes in `test/helpers/upstreams.ts`, and the class name in the `SERVICES` list in `test/main.test.ts`.
 
 See `AGENTS.md` for development conventions.
 

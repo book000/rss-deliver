@@ -21,14 +21,14 @@ The published site is also an input: the previous feed (`<ServiceClassName>.xml`
 pnpm install        # install dependencies (other package managers are rejected by preinstall)
 pnpm start          # run src/main.ts once with tsx (real requests; writes ./output)
 pnpm dev            # same with tsx watch
-pnpm lint           # run-p: prettier --check src, eslint, tsc
-pnpm fix            # run-s: prettier --write src, eslint --fix
-pnpm exec tsx src/verify/disney-parks-new-shows.ts   # offline verification of DisneyParksNewShows (fixtures only)
+pnpm lint           # run-p: prettier --check src test, eslint, tsc
+pnpm fix            # run-s: prettier --write src test, eslint --fix
+pnpm test           # vitest run --coverage (offline)
 ```
 
-There is no build step and no test framework; `tsx` runs the TypeScript directly. Run `pnpm lint` before committing, and the verify script when you touch `src/utils/show-classifier.ts` or `src/services/disney-parks-new-shows.ts`. Node.js is pinned in `.node-version` and pnpm in `package.json`.
+There is no build step; `tsx` runs the TypeScript directly. Run `pnpm lint` and `pnpm test` before committing, and add or update tests in `test/` for behaviour changes. Node.js is pinned in `.node-version` and pnpm in `package.json`.
 
-CI (`.github/workflows/nodejs-ci-pnpm.yml`) calls the reusable pnpm workflow from `book000/templates`. `canvas` needs the apt packages in `.github/apt-packages.txt` to build, and the platforms of the native binaries of `canvas` and `sharp` are limited by `pnpm.supportedArchitectures` in `package.json`. CI must pass before merging.
+CI (`.github/workflows/nodejs-ci-pnpm.yml`) calls the reusable pnpm workflow from `book000/templates`, which runs `pnpm test` as part of the required Node CI check. `canvas` needs the apt packages in `.github/apt-packages.txt` to build, and the platforms of the native binaries of `canvas` and `sharp` are limited by `pnpm.supportedArchitectures` in `package.json`. CI must pass before merging.
 
 ## Structure
 
@@ -38,7 +38,7 @@ CI (`.github/workflows/nodejs-ci-pnpm.yml`) calls the reusable pnpm workflow fro
 - `src/types.d.ts`: ambient type declarations.
 - `src/model/`: `collect-result.ts` (`Item`, `CollectResult`), `service-information.ts` (channel fields), `deleted-article.ts`.
 - `src/utils/`: `previous-feed.ts` (loads the published feed, `inheritPubDate`, `carryOverPreviousFeed`), `deleted-articles-tracker.ts` (detects deleted articles and writes `output/deleted-articles-history.json`, on every run), `article-fetcher.ts` (`fetchArticleWithCache`, cache in `.article-cache/<kebab-case class name>`), `show-classifier.ts` (rule-based classifier for `DisneyParksNewShows`).
-- `src/verify/`: offline verification script and fixtures.
+- `test/`: Vitest suite, with fixtures in `test/fixtures/` and shared helpers in `test/helpers/`. No network access is allowed: `test/helpers/setup.ts` makes any unstubbed `fetch` fail, so use `stubFetch`. Line and branch coverage thresholds are set in `vitest.config.ts`. Known defects are pinned with `it.fails` (turn it into `it` when fixing). HTML fixtures use the `.html.txt` suffix so that Prettier does not rewrite them.
 - `.github/workflows/update-rss.yml`: hourly collection and GitHub Pages deployment on a self-hosted runner. It uses the `update-rss` concurrency group (no cancel of a running run) so runs do not pile up while the runner is unavailable.
 - `.github/workflows/monitor-update-rss-queue.yml`: hourly check on `ubuntu-latest` that sends a Discord notification when an `Update RSS` run has been queued for more than 120 minutes.
 
@@ -49,6 +49,7 @@ CI (`.github/workflows/nodejs-ci-pnpm.yml`) calls the reusable pnpm workflow fro
 3. Use the built-in `fetch` (there is no HTTP client dependency), `cheerio` for HTML, `fast-xml-parser` for XML, and `fetchArticleWithCache` for article pages.
 4. Log with `Logger.configure(...)` from `@book000/node-utils`.
 5. Do not implement `pubDate` fallback or deleted-article tracking in a service; `main.ts` and `BaseService` handle them.
+6. Add a fixture-based test in `test/`, the service's routes in `test/helpers/upstreams.ts`, and the class name in the `SERVICES` list in `test/main.test.ts`.
 
 When a source is unavailable, return `{ status: false, items: [] }` (a service that throws is also caught per service in `main.ts`), so one failing source does not stop the run. `main.ts` then copies the previously published feed to `output/` unchanged (`carryOverPreviousFeed`), so the feed stays on the site. If the previous feed returns 404, no file is written; other failures to load or preserve it abort publication.
 
