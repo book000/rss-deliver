@@ -92,6 +92,12 @@ export default class TdrUpdates extends BaseService {
         'content:encoded': content,
       })
     }
+
+    if (items.length === 0) {
+      logger.warn('❗ No items found')
+      return { status: false, items: [] }
+    }
+
     return {
       status: true,
       items,

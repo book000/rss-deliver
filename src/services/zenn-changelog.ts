@@ -97,6 +97,8 @@ export default class ZennChangelog extends BaseService {
     const logger = Logger.configure('ZennChangelog::collect')
     const parser = new XMLParser({
       ignoreAttributes: false,
+      // A single item would otherwise be parsed as an object
+      isArray: (name) => name === 'item',
     })
     const res = await fetch('https://info.zenn.dev/rss/feed.xml')
     if (res.status !== 200) {

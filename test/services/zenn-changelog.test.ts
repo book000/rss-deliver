@@ -32,8 +32,7 @@ it('leaves the page header and footer out of the content', async () => {
   expect(items[0]['content:encoded']).not.toMatch(/<header|<footer/)
 })
 
-// Known defect: a single item is parsed as an object, not an array
-it.fails('lists a feed that has a single entry', async () => {
+it('lists a feed that has a single entry', async () => {
   stubFetch({
     ...zennRoutes(),
     'info.zenn.dev/rss/feed.xml': `<rss><channel><item><title>a</title><link>${LINK}</link></item></channel></rss>`,
