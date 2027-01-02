@@ -28,7 +28,7 @@
     "test": "vitest run --coverage"
   },
   "devDependencies": {
-    "@book000/eslint-config": "1.17.18",
+    "@book000/eslint-config": "1.19.1",
     "@book000/node-utils": "1.27.46",
     "@types/node": "26.6.12",
     "@vitest/coverage-v8": "5.1.2",
