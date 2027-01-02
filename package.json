@@ -37,7 +37,7 @@
     "eslint": "10.17.0",
     "fast-xml-builder": "1.3.4",
     "fast-xml-parser": "5.12.2",
-    "node-ical": "0.27.7",
+    "node-ical": "0.28.0",
     "npm-run-all2": "9.1.0",
     "pdfjs-dist": "6.5.438",
     "prettier": "3.10.3",
